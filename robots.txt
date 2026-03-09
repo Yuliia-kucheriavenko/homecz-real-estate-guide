@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Disallow service pages
+Disallow: /thankyou.html
+
+# Sitemap location
+Sitemap: https://yourdomain.com/sitemap.xml
+

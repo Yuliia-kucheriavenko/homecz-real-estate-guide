@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recenze - Homecz</title>
+    <meta name="description" content="Přečtěte si recenze a zkušenosti uživatelů s platformou Homecz. Zjistěte, jak vám můžeme pomoci při hledání informací o bydlení v Praze.">
+    <meta name="keywords" content="recenze Homecz, hodnocení, zkušenosti uživatelů, nemovitosti Praha">
+    
+    <!-- Favicon -->
+    <link href="img/favicon.png" rel="icon">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header-fixed">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">
+                    <span class="text-primary">Home</span><span class="text-warning">cz</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Domů</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="aboutus.html">O nás</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="catalog.html">Katalog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="reviews.html">Recenze</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacts.html">Kontakt</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="privacy.html">Privacy</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="terms.html">Terms</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="cookies.html">Cookies</a>
+                        </li>
+                    </ul>
+                    <a href="contacts.html" class="btn btn-warning ms-3 px-4">Kontakt</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h1>Recenze</h1>
+                    <p class="lead mt-3">
+                        Přečtěte si zkušenosti našich uživatelů a zjistěte, jak jim Homecz pomohl při hledání informací o trhu nemovitostí v České republice.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Úvod Section -->
+    <section class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="text-center mb-5">
+                        <span class="text-warning text-uppercase fw-bold small">Co říkají uživatelé</span>
+                        <h2 class="display-5 fw-bold mt-2 mb-4">Důvěra je základ</h2>
+                    </div>
+                    
+                    <p class="lead text-center mb-4">
+                        Reálné zkušenosti našich návštěvníků jsou pro nás nejdůležitější zpětnou vazbou. Budujeme platformu, která pomáhá lidem orientovat se na trhu nemovitostí, a každý názor nás posouvá vpřed.
+                    </p>
+                    
+                    <p class="text-center">
+                        Níže najdete výběr recenzí od lidí, kteří využili naše analýzy, průvodce a přehledy při svém hledání. Jejich slova jsou pro nás důkazem, že transparentnost a nezávislé informace mají svou hodnotu.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recenze Section -->
+    <section class="py-5 bg-light">
+        <div class="container py-5">
+            <div id="reviewsCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#reviewsCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#reviewsCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#reviewsCarousel" data-bs-slide-to="2"></button>
+                    <button type="button" data-bs-target="#reviewsCarousel" data-bs-slide-to="3"></button>
+                    <button type="button" data-bs-target="#reviewsCarousel" data-bs-slide-to="4"></button>
+                    <button type="button" data-bs-target="#reviewsCarousel" data-bs-slide-to="5"></button>
+                </div>
+                
+                <div class="carousel-inner">
+                    <!-- Review 1 -->
+                    <div class="carousel-item active">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="testimonial-card text-center">
+                                    <div class="mb-3">
+                                        <span class="material-icons-outlined text-warning" style="font-size: 48px;">format_quote</span>
+                                    </div>
+                                    <p class="lead mb-4">
+                                        "Homecz mi pomohl pochopit rozdíly mezi jednotlivými pražskými čtvrtěmi. Konečně jsem našla objektivní informace bez naléhavých prodejních nabídek. Díky analýzám jsem si dokázala udělat jasný obrázek o trhu."
+                                    </p>
+                                    <h5 class="testimonial-author mb-1">Jana Nováková</h5>
+                                    <p class="text-muted small">Praha</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Review 2 -->
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="testimonial-card text-center">
+                                    <div class="mb-3">
+                                        <span class="material-icons-outlined text-warning" style="font-size: 48px;">format_quote</span>
+                                    </div>
+                                    <p class="lead mb-4">
+                                        "Oceňuji transparentnost a jasný obsah. Žádné skryté reklamy, jen užitečné tipy a aktuální data. Jako kupující jsem potřeboval nezávislý zdroj a Homecz byl přesně tím pravým."
+                                    </p>
+                                    <h5 class="testimonial-author mb-1">Tomáš Svoboda</h5>
+                                    <p class="text-muted small">Brno</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Review 3 -->
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="testimonial-card text-center">
+                                    <div class="mb-3">
+                                        <span class="material-icons-outlined text-warning" style="font-size: 48px;">format_quote</span>
+                                    </div>
+                                    <p class="lead mb-4">
+                                        "Skvělá platforma pro každého, kdo chce porozumět trhu nemovitostí. Podrobné popisy lokalit a trendy mi daly důvěru při rozhodování, kam investovat. Homecz je opravdu užitečný průvodce."
+                                    </p>
+                                    <h5 class="testimonial-author mb-1">Petra Dvořáková</h5>
+                                    <p class="text-muted small">Praha</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Review 4 -->
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="testimonial-card text-center">
+                                    <div class="mb-3">
+                                        <span class="material-icons-outlined text-warning" style="font-size: 48px;">format_quote</span>
+                                    </div>
+                                    <p class="lead mb-4">
+                                        "Líbí se mi, že Homecz se nesnaží nic prodat, ale pouze informovat. Detailní srovnání lokalit mi ušetřilo hodiny hledání. Konečně zdroj, kterému můžu věřit."
+                                    </p>
+                                    <h5 class="testimonial-author mb-1">Martin Král</h5>
+                                    <p class="text-muted small">Plzeň</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Review 5 -->
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="testimonial-card text-center">
+                                    <div class="mb-3">
+                                        <span class="material-icons-outlined text-warning" style="font-size: 48px;">format_quote</span>
+                                    </div>
+                                    <p class="lead mb-4">
+                                        "Jako začátečník v oblasti nemovitostí jsem ocenila jednoduchost a přehlednost celého webu. Tipy pro kupující byly srozumitelné a praktické. Homecz mi dal jistotu při rozhodování."
+                                    </p>
+                                    <h5 class="testimonial-author mb-1">Lucie Černá</h5>
+                                    <p class="text-muted small">Ostrava</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Review 6 -->
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="testimonial-card text-center">
+                                    <div class="mb-3">
+                                        <span class="material-icons-outlined text-warning" style="font-size: 48px;">format_quote</span>
+                                    </div>
+                                    <p class="lead mb-4">
+                                        "Homecz nabízí přesně to, co jsem hledal – komplexní informace bez zbytečného marketingu. Katalog domů a analýzy trhu mi poskytly reálný obraz situace. Velmi užitečný nástroj."
+                                    </p>
+                                    <h5 class="testimonial-author mb-1">Jakub Procházka</h5>
+                                    <p class="text-muted small">Praha</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="carousel-control-prev" type="button" data-bs-target="#reviewsCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon bg-primary rounded-circle p-3" aria-hidden="true"></span>
+                    <span class="visually-hidden">Předchozí</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#reviewsCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon bg-primary rounded-circle p-3" aria-hidden="true"></span>
+                    <span class="visually-hidden">Další</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3">
+                        <span class="text-primary">Home</span><span class="text-warning">cz</span>
+                    </h5>
+                    <p class="text-light">
+                        Váš průvodce světem bydlení v Praze a České republice. Nezávislé informace a analýzy trhu nemovitostí.
+                    </p>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold mb-3">Stránky</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="text-light text-decoration-none">Domů</a></li>
+                        <li class="mb-2"><a href="aboutus.html" class="text-light text-decoration-none">O nás</a></li>
+                        <li class="mb-2"><a href="catalog.html" class="text-light text-decoration-none">Katalog</a></li>
+                        <li class="mb-2"><a href="reviews.html" class="text-light text-decoration-none">Recenze</a></li>
+                        <li class="mb-2"><a href="contacts.html" class="text-light text-decoration-none">Kontakt</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold mb-3">Informace</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="privacy.html" class="text-light text-decoration-none">Privacy Policy</a></li>
+                        <li class="mb-2"><a href="terms.html" class="text-light text-decoration-none">Terms of Use</a></li>
+                        <li class="mb-2"><a href="cookies.html" class="text-light text-decoration-none">Cookie Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold mb-3">Kontakt</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <span class="material-icons-outlined small align-middle">email</span>
+                            <a href="mailto:homecz@gmail.com" class="text-light text-decoration-none ms-2">homecz@gmail.com</a>
+                        </li>
+                        <li class="mb-2">
+                            <span class="material-icons-outlined small align-middle">phone</span>
+                            <a href="tel:+420251010134" class="text-light text-decoration-none ms-2">+420 251 010 134</a>
+                        </li>
+                        <li class="mb-2">
+                            <span class="material-icons-outlined small align-middle">location_on</span>
+                            <span class="text-light ms-2">Cukrovarská 94/17, 196 00 Praha-Čakovice</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 bg-secondary">
+            <div class="text-center text-light">
+                <p class="mb-0">&copy; 2026 Homecz. Všechna práva vyhrazena.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
+

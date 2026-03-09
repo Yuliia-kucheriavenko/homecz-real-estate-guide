@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Katalog domů - Homecz</title>
+    <meta
+      name="description"
+      content="Prozkoumejte katalog domů v Praze a České republice. Aktuální přehled typů domů, lokalit a trendů na trhu nemovitostí."
+    />
+    <meta
+      name="keywords"
+      content="katalog domů Praha, typy domů, rodinné domy Česko, nemovitosti katalog"
+    />
+
+    <!-- Favicon -->
+    <link href="img/favicon.png" rel="icon" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Material Icons -->
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header-fixed">
+      <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+          <a class="navbar-brand fw-bold" href="index.html">
+            <span class="text-primary">Home</span
+            ><span class="text-warning">cz</span>
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Domů</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="aboutus.html">O nás</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="catalog.html">Katalog</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="reviews.html">Recenze</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contacts.html">Kontakt</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="privacy.html">Privacy</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="terms.html">Terms</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="cookies.html">Cookies</a>
+              </li>
+            </ul>
+            <a href="contacts.html" class="btn btn-warning ms-3 px-4"
+              >Kontakt</a
+            >
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center">
+            <h1>Katalog domů</h1>
+            <p class="lead mt-3">
+              Prozkoumejte různé typy domů a lokality v Praze a celé České
+              republice. Získejte přehled o aktuálních trendech a možnostech
+              bydlení bez zbytečných obchodních nabídek.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Domy týdne Section -->
+    <section class="py-5 bg-white">
+      <div class="container py-5">
+        <div class="text-center mb-5">
+          <span class="text-warning text-uppercase fw-bold small"
+            >Aktuální výběr</span
+          >
+          <h2 class="display-5 fw-bold mt-2 mb-4">Domy týdne</h2>
+        </div>
+
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-lg-6">
+            <div class="card catalog-card border-0 shadow-sm h-100">
+              <div class="position-relative">
+                <img
+                  src="./img/catalog-villa-dejvice.webp"
+                  class="card-img-top"
+                  alt="Vila v Dejvicích"
+                />
+                <span class="catalog-badge">Nová</span>
+              </div>
+              <div class="card-body p-4">
+                <h4 class="card-title fw-bold mb-3">
+                  Moderní vila v Dejvicích
+                </h4>
+                <p class="card-text mb-3">
+                  Tato elegantní vila spojuje minimalistický design s
+                  funkcionalitou. Nachází se v klidné části Dejvic s výbornou
+                  dostupností do centra. Ideální volba pro rodiny, které hledají
+                  komfort a privátnost.
+                </p>
+                <div class="d-flex justify-content-between text-muted small">
+                  <span
+                    ><span class="material-icons-outlined small align-middle"
+                      >location_on</span
+                    >
+                    Praha 6 - Dejvice</span
+                  >
+                  <span
+                    ><span class="material-icons-outlined small align-middle"
+                      >square_foot</span
+                    >
+                    280 m²</span
+                  >
+                  <span
+                    ><span class="material-icons-outlined small align-middle"
+                      >home</span
+                    >
+                    Moderní vila</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-lg-6">
+            <div class="card catalog-card border-0 shadow-sm h-100">
+              <div class="position-relative">
+                <img
+                  src="./img/catalog-historic-vinohrady.webp"
+                  class="card-img-top"
+                  alt="Historický dům ve Vinohradech"
+                />
+                <span class="catalog-badge">Doporučeno</span>
+              </div>
+              <div class="card-body p-4">
+                <h4 class="card-title fw-bold mb-3">
+                  Historický dům ve Vinohradech
+                </h4>
+                <p class="card-text mb-3">
+                  Původní vila z roku 1920 s autentickými prvky a
+                  zrekonstruovaným interiérem. Nachází se v prestižní lokalitě s
+                  kulturním zázemím. Unikátní charakter pro milovníky historie a
+                  architektury.
+                </p>
+                <div class="d-flex justify-content-between text-muted small">
+                  <span
+                    ><span class="material-icons-outlined small align-middle"
+                      >location_on</span
+                    >
+                    Praha 2 - Vinohrady</span
+                  >
+                  <span
+                    ><span class="material-icons-outlined small align-middle"
+                      >square_foot</span
+                    >
+                    320 m²</span
+                  >
+                  <span
+                    ><span class="material-icons-outlined small align-middle"
+                      >home</span
+                    >
+                    Historická vila</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-lg-6">
+            <div class="card catalog-card border-0 shadow-sm h-100">
+              <div class="position-relative">
+                <img
+                  src="./img/catalog-family-stodulky.webp"
+                  class="card-img-top"
+                  alt="Rodinný dům ve Stodůlkách"
+                  style="max-height: 350px; object-fit: cover"
+                />
+              </div>
+              <div class="card-body p-4">
+                <h4 class="card-title fw-bold mb-3">
+                  Rodinný dům ve Stodůlkách
+                </h4>
+                <p class="card-text mb-3">
+                  Praktický rodinný dům s velkou zahradou, ideální pro mladé
+                  rodiny. Dostupná cena, bezpečné okolí a dobrá dostupnost do
+                  centra pomocí metra. Perfektní poměr cena-výkon pro první
+                  bydlení.
+                </p>
+                <div class="d-flex justify-content-between text-muted small">
+                  <span
+                    ><span class="material-icons-outlined small align-middle"
+                      >location_on</span
+                    >
+                    Praha 13 - Stodůlky</span
+                  >
+                  <span
+                    ><span class="material-icons-outlined small align-middle"
+                      >square_foot</span
+                    >
+                    180 m²</span
+                  >
+                  <span
+                    ><span class="material-icons-outlined small align-middle"
+                      >home</span
+                    >
+                    Rodinný dům</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-lg-6">
+            <div class="card catalog-card border-0 shadow-sm h-100">
+              <div class="position-relative">
+                <img
+                  src="./img/catalog-nature-okolí.webp"
+                  class="card-img-top"
+                  alt="Dům v přírodě"
+                  style="max-height: 350px; object-fit: cover"
+                />
+              </div>
+              <div class="card-body p-4">
+                <h4 class="card-title fw-bold mb-3">
+                  Dům v přírodě, okolí Prahy
+                </h4>
+                <p class="card-text mb-3">
+                  Moderní dům obklopený zelení, vzdálený 25 km od centra Prahy.
+                  Ideální pro ty, kteří hledají klid, prostor a přímé spojení s
+                  krajinou. Perfektní pro home office a aktivní životní styl.
+                </p>
+                <div class="d-flex justify-content-between text-muted small">
+                  <span
+                    ><span class="material-icons-outlined small align-middle"
+                      >location_on</span
+                    >
+                    Středočeský kraj</span
+                  >
+                  <span
+                    ><span class="material-icons-outlined small align-middle"
+                      >square_foot</span
+                    >
+                    220 m²</span
+                  >
+                  <span
+                    ><span class="material-icons-outlined small align-middle"
+                      >home</span
+                    >
+                    Venkovský dům</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trendy výběru Section -->
+    <section class="py-5 bg-primary text-white">
+      <div class="container py-5">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="text-center mb-5">
+              <span class="text-warning text-uppercase fw-bold small"
+                >Co se hledá</span
+              >
+              <h2 class="display-5 fw-bold mt-2 mb-4">Trendy výběru</h2>
+            </div>
+
+            <p class="lead text-center mb-4">
+              V současné době kupující nejvíce hledají domy s udržitelnými
+              prvky, energetickou efektivitou a dostatkem prostoru pro práci z
+              domova. Preference se přesouvají od luxusu k funkcionalitě.
+            </p>
+
+            <p class="text-center mb-5">
+              Sledujeme měsíční změny v preferencích kupujících a pravidelně
+              aktualizujeme naše přehledy podle aktuálních trendů na trhu.
+            </p>
+
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="d-flex">
+                  <div
+                    class="icon-box bg-warning text-primary rounded me-3 flex-shrink-0"
+                  >
+                    <span class="material-icons-outlined">bolt</span>
+                  </div>
+                  <div>
+                    <h5 class="fw-bold mb-2">Energetická efektivita</h5>
+                    <p class="mb-0">
+                      Domy s vysokou energetickou třídou a obnovitelnými zdroji
+                      energie.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="d-flex">
+                  <div
+                    class="icon-box bg-warning text-primary rounded me-3 flex-shrink-0"
+                  >
+                    <span class="material-icons-outlined">laptop_mac</span>
+                  </div>
+                  <div>
+                    <h5 class="fw-bold mb-2">Prostor pro home office</h5>
+                    <p class="mb-0">
+                      Samostatná pracovna nebo flexibilní prostor pro práci z
+                      domova.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="d-flex">
+                  <div
+                    class="icon-box bg-warning text-primary rounded me-3 flex-shrink-0"
+                  >
+                    <span class="material-icons-outlined">nature</span>
+                  </div>
+                  <div>
+                    <h5 class="fw-bold mb-2">Příroda a zahrada</h5>
+                    <p class="mb-0">
+                      Domy s vlastní zahradou nebo blízkostí parků a zeleně.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="d-flex">
+                  <div
+                    class="icon-box bg-warning text-primary rounded me-3 flex-shrink-0"
+                  >
+                    <span class="material-icons-outlined">train</span>
+                  </div>
+                  <div>
+                    <h5 class="fw-bold mb-2">Dostupnost MHD</h5>
+                    <p class="mb-0">
+                      Blízkost metra, tramvaje nebo vlakových spojů do centra.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-light">
+      <div class="container py-5">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center">
+            <h2 class="display-5 fw-bold mb-4">
+              Máte dotazy o konkrétním domě?
+            </h2>
+            <p class="lead mb-4">
+              Rádi vám poskytneme další informace nebo zodpovíme vaše otázky
+              ohledně trendů na trhu nemovitostí.
+            </p>
+            <a href="contacts.html" class="btn btn-primary btn-lg px-5 py-3"
+              >Kontaktujte nás</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-white py-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <h5 class="fw-bold mb-3">
+              <span class="text-primary">Home</span
+              ><span class="text-warning">cz</span>
+            </h5>
+            <p class="text-light">
+              Váš průvodce světem bydlení v Praze a České republice. Nezávislé
+              informace a analýzy trhu nemovitostí.
+            </p>
+          </div>
+          <div class="col-lg-2 col-md-6">
+            <h6 class="fw-bold mb-3">Stránky</h6>
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <a href="index.html" class="text-light text-decoration-none"
+                  >Domů</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="aboutus.html" class="text-light text-decoration-none"
+                  >O nás</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="catalog.html" class="text-light text-decoration-none"
+                  >Katalog</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="reviews.html" class="text-light text-decoration-none"
+                  >Recenze</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="contacts.html" class="text-light text-decoration-none"
+                  >Kontakt</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h6 class="fw-bold mb-3">Informace</h6>
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <a href="privacy.html" class="text-light text-decoration-none"
+                  >Privacy Policy</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="terms.html" class="text-light text-decoration-none"
+                  >Terms of Use</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="cookies.html" class="text-light text-decoration-none"
+                  >Cookie Policy</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h6 class="fw-bold mb-3">Kontakt</h6>
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <span class="material-icons-outlined small align-middle"
+                  >email</span
+                >
+                <a
+                  href="mailto:homecz@gmail.com"
+                  class="text-light text-decoration-none ms-2"
+                  >homecz@gmail.com</a
+                >
+              </li>
+              <li class="mb-2">
+                <span class="material-icons-outlined small align-middle"
+                  >phone</span
+                >
+                <a
+                  href="tel:+420251010134"
+                  class="text-light text-decoration-none ms-2"
+                  >+420 251 010 134</a
+                >
+              </li>
+              <li class="mb-2">
+                <span class="material-icons-outlined small align-middle"
+                  >location_on</span
+                >
+                <span class="text-light ms-2"
+                  >Cukrovarská 94/17, 196 00 Praha-Čakovice</span
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <hr class="my-4 bg-secondary" />
+        <div class="text-center text-light">
+          <p class="mb-0">&copy; 2026 Homecz. Všechna práva vyhrazena.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+  </body>
+</html>
